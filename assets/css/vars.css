@@ -1,0 +1,20 @@
+:root {
+    --bg: #0e0f13;
+    --surface: #171920;
+    --surface-2: #1f222b;
+    --border: #2a2e3a;
+    --border-hover: #3a3f50;
+    --text: #e8eaf0;
+    --muted: #8b90a0;
+    --accent: rgb(124 92 255 / .75);
+    --accent-2: rgb(95 54 255);
+    --star: #f5b942;
+    --busy: #fca5a5;
+    --busy-border: rgb(252 165 165 / .35);
+    --chip-active-bg: rgb(124 92 255 / .15);
+    --chip-active-text: #cfc6ff;
+    --cover-bg: linear-gradient(135deg, #2b2f3d, #1c1f28);
+    --cover-text: #4b5063;
+    --shodow: 0 10px 30px rgb(0 0 0 / .25);
+    --radius: 22px;
+}

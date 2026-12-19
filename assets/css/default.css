@@ -1,0 +1,18 @@
+@import "./vars.css";
+@import "./base.css";
+
+.layout {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    grid-template-rows: 85px 1fr;
+    grid-template-areas:
+            "menu header"
+            "menu content";
+
+    .menu {
+        background: red;
+    }
+    .header {
+        background: green;
+    }
+}
