@@ -1,14 +1,16 @@
 <?php
-
+/**
+ * @var array $recommendationSliderGame;
+ */
 ?>
 <div class="slider">
-
+    <?php foreach ($recommendationSliderGame as $item): ?>
         <article class="slide">
             <div class="img_wrapper">
-
+                <?= getCoverByGame($item['id']) ?>
             </div>
             <div class="info">
-                <h2 class="title"></h2>
+                <h2 class="title"><?= htmlspecialchars($item['name']) ?></h2>
                 <div class="rating">
 
 
@@ -26,7 +28,7 @@
                 </div>
             </div>
         </article>
-
+    <?php endforeach ?>
 </div>
 <div class="container game_list">
 

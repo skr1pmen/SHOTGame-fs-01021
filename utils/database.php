@@ -14,3 +14,28 @@ try {
 } catch (PDOException $error) {
     die("Ошибка подключения к бд:" . $error->getMessage());
 }
+
+function query($sql, $params = []) {
+    global $pdo;
+    $query = $pdo->prepare($sql);
+    $query->execute($params);
+    return $query;
+}
+
+function select($sql, $params = []) {
+    $result = query($sql, $params);
+    return $result->fetchAll(PDO::FETCH_ASSOC);
+}
+function insert($sql, $params = []) {
+    global $pdo;
+    query($sql, $params);
+    return (int)$pdo->lastInsertId();
+}
+function update($sql, $params = []) {
+    $result = query($sql, $params);
+    return $result->rowCount();
+}
+function delete($sql, $params = []) {
+    $result = query($sql, $params);
+    return $result->rowCount();
+}
